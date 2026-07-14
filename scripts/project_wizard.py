@@ -46,6 +46,8 @@ def mcu_config(config, source_dir):
             core = "ARM Cortex-M4F"
         elif device.startswith("STM32F7"):
             core = "ARM Cortex-M7F"
+        elif device.startswith("STM32F0"):
+            core = "ARM Cortex-M0"
         elif device.startswith("nRF51"):
             core = "ARM Cortex-M0"
         elif device.startswith("nRF52"):

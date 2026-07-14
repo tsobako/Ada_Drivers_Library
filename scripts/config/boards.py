@@ -12,6 +12,7 @@ def list_of_boards():
             'STM32F769_Discovery',
             'STM32_H405',
             'NUCLEO_F446ZE',
+            'NUCLEO_G071RB',
             'Crazyflie',
             'Feather_STM32F405',
             'OpenMV2',
@@ -47,7 +48,19 @@ def load_board_config(config):
             config.add_source_dir('boards/stm32_common/nucleo_f446ze/', origin)
 
         config.add_source_dir('boards/stm32_common/common/', origin)
+    elif board == "NUCLEO_G071RB":
+        config.pre_define('Architecture', 'ARM', origin)
+        config.pre_define('Vendor', 'STMicro', origin)
+        config.pre_define('Device_Family', 'STM32G0', origin)
+        config.pre_define('Device_Name', 'STM32G071RBTx', origin)
+        config.pre_define('High_Speed_External_Clock', '8000000', origin)
+        config.pre_define('Has_ZFP_Runtime', 'False', origin)
+        config.pre_define('Has_Ravenscar_SFP_Runtime', 'True', origin)
+        config.pre_define('Has_Ravenscar_Full_Runtime', 'True', origin)
+        config.pre_define('Runtime_Name_Suffix', 'stm32g0', origin)
 
+        config.add_source_dir('boards/stm32_common/nucleo_g071rb/', origin)
+        config.add_source_dir('boards/stm32_common/common/', origin)
     elif board == "STM32F429_Discovery":
         config.pre_define('Architecture', 'ARM', origin)
         config.pre_define('Vendor', 'STMicro', origin)

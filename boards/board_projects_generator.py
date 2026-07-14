@@ -18,6 +18,7 @@ BOARDS = {
     'STM32F746_Discovery': { 'rts_profiles': ['light-tasking', 'embedded']},
     'STM32F769_Discovery': { 'rts_profiles': ['light-tasking', 'embedded']},
     'NUCLEO_F446ZE':       { 'rts_profiles': ['light-tasking', 'embedded']},
+    'NUCLEO_G071RB':       { 'rts_profiles': ['light-tasking', 'embedded']},
     'Feather_STM32F405':   { 'rts_profiles': ['light-tasking', 'embedded']},
     'STM32_H405':          { 'rts_profiles': ['light-tasking', 'embedded']},
     }
@@ -36,7 +37,8 @@ FOLDERS = {'Crazyflie': 'crazyflie',
            'STM32F469_Discovery': 'stm32f469_discovery',
            'STM32F746_Discovery': 'stm32f746_discovery',
            'STM32F769_Discovery': 'stm32f769_discovery',
-           'NUCLEO_F446ZE':       'nucleo_f446ze',
+           'nucleo_f446ze':       'nucleo_f446ze',
+           'nucleo_g071rb':       'nucleo_g071rb',
            'Feather_STM32F405':   'feather_stm32f405',
            'STM32_H405':          'stm32_h405'}
 
